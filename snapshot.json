@@ -1,117 +1,117 @@
 {
-  "timestamp": "2026-11-30T04:03:04.599Z",
-  "local_time": "2026-11-30 12:03 CST",
+  "timestamp": "2026-12-01T11:37:58.673Z",
+  "local_time": "2026-12-01 19:37 CST",
   "tone": "风险偏好 (Risk-on)",
-  "tone_avg": 2.01,
+  "tone_avg": 2.78,
   "analysis": null,
   "tokens": [
     {
       "id": "bitcoin",
       "symbol": "btc",
       "name": "Bitcoin",
-      "current_price": 60442,
-      "price_change_percentage_24h": 2.05,
-      "low_24h": 58319,
-      "high_24h": 60870
+      "current_price": 61238,
+      "price_change_percentage_24h": 2.74,
+      "low_24h": 57848,
+      "high_24h": 61274
     },
     {
       "id": "ethereum",
       "symbol": "eth",
       "name": "Ethereum",
-      "current_price": 1675.27,
-      "price_change_percentage_24h": 2.05,
-      "low_24h": 1605.39,
-      "high_24h": 1674.29
+      "current_price": 1710.08,
+      "price_change_percentage_24h": 2.87,
+      "low_24h": 1618.54,
+      "high_24h": 1711.65
     },
     {
       "id": "binancecoin",
       "symbol": "bnb",
       "name": "BNB",
-      "current_price": 558.72,
-      "price_change_percentage_24h": 1.55,
-      "low_24h": 540.67,
-      "high_24h": 561.11
+      "current_price": 564.58,
+      "price_change_percentage_24h": 2.2,
+      "low_24h": 544.56,
+      "high_24h": 567.49
     },
     {
       "id": "solana",
       "symbol": "sol",
       "name": "Solana",
-      "current_price": 71.99,
-      "price_change_percentage_24h": 2.41,
-      "low_24h": 69.18,
-      "high_24h": 72.63
+      "current_price": 73.69,
+      "price_change_percentage_24h": 3.3,
+      "low_24h": 70.21,
+      "high_24h": 73.88
     },
     {
       "id": "bittensor",
       "symbol": "tao",
       "name": "Bittensor",
-      "current_price": 186.1,
-      "price_change_percentage_24h": 2.86,
-      "low_24h": 175.99,
-      "high_24h": 188.26
+      "current_price": 187.91,
+      "price_change_percentage_24h": 2.4,
+      "low_24h": 176.87,
+      "high_24h": 187.61
     },
     {
       "id": "fetch-ai",
       "symbol": "fet",
       "name": "Artificial Superintelligence Alliance",
-      "current_price": 0.124743,
-      "price_change_percentage_24h": 1.54,
-      "low_24h": 0.117593,
-      "high_24h": 0.125938
+      "current_price": 0.124575,
+      "price_change_percentage_24h": 1.95,
+      "low_24h": 0.116529,
+      "high_24h": 0.125251
     },
     {
       "id": "near",
       "symbol": "near",
       "name": "NEAR Protocol",
-      "current_price": 2.99,
-      "price_change_percentage_24h": 2.18,
-      "low_24h": 2.86,
-      "high_24h": 3.02
+      "current_price": 3.28,
+      "price_change_percentage_24h": 9.64,
+      "low_24h": 2.9,
+      "high_24h": 3.34
     },
     {
       "id": "render-token",
       "symbol": "render",
       "name": "Render",
-      "current_price": 1.32,
-      "price_change_percentage_24h": 0.6,
-      "low_24h": 1.28,
-      "high_24h": 1.34
+      "current_price": 1.33,
+      "price_change_percentage_24h": 3.6,
+      "low_24h": 1.25,
+      "high_24h": 1.33
     },
     {
       "id": "virtual-protocol",
       "symbol": "virtual",
       "name": "Virtuals Protocol",
-      "current_price": 0.352037,
-      "price_change_percentage_24h": -0.04,
-      "low_24h": 0.34092,
-      "high_24h": 0.360217
+      "current_price": 0.363488,
+      "price_change_percentage_24h": 3.26,
+      "low_24h": 0.342,
+      "high_24h": 0.368581
     },
     {
       "id": "uniswap",
       "symbol": "uni",
       "name": "Uniswap",
-      "current_price": 4.69,
-      "price_change_percentage_24h": 0.68,
-      "low_24h": 4.52,
-      "high_24h": 4.77
+      "current_price": 4.94,
+      "price_change_percentage_24h": 5.62,
+      "low_24h": 4.55,
+      "high_24h": 5.01
     },
     {
       "id": "aave",
       "symbol": "aave",
       "name": "Aave",
-      "current_price": 93.29,
-      "price_change_percentage_24h": 2.25,
-      "low_24h": 89.1,
-      "high_24h": 94.25
+      "current_price": 98.51,
+      "price_change_percentage_24h": 6.38,
+      "low_24h": 91.39,
+      "high_24h": 98.64
     },
     {
       "id": "curve-dao-token",
       "symbol": "crv",
       "name": "Curve DAO",
-      "current_price": 0.170544,
-      "price_change_percentage_24h": -1.3,
-      "low_24h": 0.16462,
-      "high_24h": 0.17334
+      "current_price": 0.174888,
+      "price_change_percentage_24h": 2.15,
+      "low_24h": 0.165474,
+      "high_24h": 0.177877
     }
   ],
   "news": []
